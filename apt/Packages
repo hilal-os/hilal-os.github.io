@@ -1,24 +1,4 @@
 Package: hilal-desktop
-Version: 2.0.2
-Section: x11
-Priority: optional
-Architecture: all
-Maintainer: Hilal OS Team <team@hilal-os.local>
-Depends: plasma-desktop, konsole, papirus-icon-theme, plymouth, python3-pyqt6, python3-pyqt6.qtwebengine, fonts-inter, sddm, qml6-module-qtquick-effects, qml6-module-qtquick-controls, qml6-module-org-kde-layershell, kde-cli-tools, libnotify-bin, policykit-1 | pkexec
-Recommends: ufw, unattended-upgrades, fonts-jetbrains-mono, python3-pyqt6.qtmultimedia, python3-pyqt6.qtpdf, spectacle
-Description: Hilal OS desktop experience
- Turns a Kubuntu 26.04 (KDE Plasma 6) system into Hilal OS: the Hilal
- global theme with a top bar and dock, Hilal Start menu, Hilal Clock widget
- with Hijri date and prayer times, Hilal wallpapers, boot and login screens,
- Kali-style terminal, hilalfetch, Hilal Welcome, Hilal Prayer (times, Qibla,
- timetable, azan alerts) and Hilal Shield (security centre).
-Filename: pool/hilal-desktop_2.0.2_all.deb
-Size: 7840528
-MD5sum: c8045748f2aebb3af418b375d7ab7053
-SHA1: e539bd7c2192d2ed2d56a2c56038105b42f5e47d
-SHA256: 12a328137cbbce33c80fd5ca9bcb1f484471d8a1292d0cfc2adac37addb904ed
-
-Package: hilal-desktop
 Version: 2.0.3
 Section: x11
 Priority: optional
@@ -57,4 +37,24 @@ Size: 7848126
 MD5sum: 94767003d78129cc0c5caef7443a8ba4
 SHA1: 9691f3a4505900ccc2518f51b51f6b5afffd0a07
 SHA256: 8b9950e447dd1eac54a7f7fa8371e7f7ea05b05b0838b540657e3caaff12f38a
+
+Package: hilal-desktop
+Version: 2.0.5
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Hilal OS Team <team@hilal-os.local>
+Depends: plasma-desktop, konsole, papirus-icon-theme, plymouth, python3-pyqt6, python3-pyqt6.qtwebengine, fonts-inter, sddm, qml6-module-qtquick-effects, qml6-module-qtquick-controls, qml6-module-org-kde-layershell, kde-cli-tools, libnotify-bin, policykit-1 | pkexec
+Recommends: ufw, unattended-upgrades, fonts-jetbrains-mono, python3-pyqt6.qtmultimedia, python3-pyqt6.qtpdf, spectacle, ffmpeg, xinput
+Description: Hilal OS desktop experience
+ Turns a Kubuntu 26.04 (KDE Plasma 6) system into Hilal OS: the Hilal
+ global theme with a top bar and dock, Hilal Start menu, Hilal Clock widget
+ with Hijri date and prayer times, Hilal wallpapers, boot and login screens,
+ Kali-style terminal, hilalfetch, Hilal Welcome, Hilal Prayer (times, Qibla,
+ timetable, azan alerts) and Hilal Shield (security centre).
+Filename: pool/hilal-desktop_2.0.5_all.deb
+Size: 7849970
+MD5sum: cc132b19cfc306338a04a83dba60b5bf
+SHA1: 679e265aabb20ce6c8fb532e1ff6ce96d9adda20
+SHA256: a655cfee36a5bc0a525bee5fc7e5864e9a8b555d130b3051682d474798838282
 
